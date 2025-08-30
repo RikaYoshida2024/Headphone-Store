@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Headphone Store</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>🎧 Headphone Store</h1>
+    <nav>
+      <button id="cart-btn">🛒 Cart (<span id="cart-count">0</span>)</button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="products">
+
+      <!-- Product 1 -->
+      <div class="product">
+        <img src="6533162cv12d-2221387495.jpg" alt="Headphone 1">
+        <h2>Noise Cancelling Headphone</h2>
+        <p>$120</p>
+        <button onclick="addToCart('Noise Cancelling Headphone', 120)">Add to Cart</button>
+      </div>
+
+      <!-- Product 2 -->
+      <div class="product">
+        <img src="beats_by_dr_dre_900_00198_01_studio_wireless_headphones_matte_1016367-177563896.jpg" alt="Headphone 2">
+        <h2>Wireless Headphone</h2>
+        <p>$90</p>
+        <button onclick="addToCart('Wireless Headphone', 90)">Add to Cart</button>
+      </div>
+
+      <!-- Product 3 -->
+      <div class="product">
+        <img src="OIP-3550684992.jpg" alt="Headphone 3">
+        <h2>Gaming Headphone</h2>
+        <p>$150</p>
+        <button onclick="addToCart('Gaming Headphone', 150)">Add to Cart</button>
+      </div>
+
+      <!-- Product 4 -->
+      <div class="product">
+        <img src="OIP-1634426264.jpg" alt="Headphone 4">
+        <h2>Wired Headphone</h2>
+        <p>$60</p>
+        <button onclick="addToCart('Wired Headphone', 60)">Add to Cart</button>
+      </div>
+
+      <!-- Product 5 -->
+      <div class="product">
+        <img src="6501045_sd-4148658353.jpg" alt="Earbuds 1">
+        <h2>Wireless Earbuds</h2>
+        <p>$70</p>
+        <button onclick="addToCart('Wireless Earbuds', 70)">Add to Cart</button>
+      </div>
+
+      <!-- Product 6 -->
+      <div class="product">
+        <img src="OIP-2697964993.jpg" alt="Earbuds 2">
+        <h2>Wired Earbuds</h2>
+        <p>$40</p>
+        <button onclick="addToCart('Wired Earbuds', 40)">Add to Cart</button>
+      </div>
+
+      <!-- Product 7 -->
+      <div class="product">
+        <img src="OIP-941412062.jpg" alt="Headphone 5">
+        <h2>Over-Ear Wireless Headphone</h2>
+        <p>$110</p>
+        <button onclick="addToCart('Over-Ear Wireless Headphone', 110)">Add to Cart</button>
+      </div>
+
+      <!-- Product 8 -->
+      <div class="product">
+        <img src="OIP-2869362665.jpg" alt="Headphone 6">
+        <h2>Sports Earbuds</h2>
+        <p>$55</p>
+        <button onclick="addToCart('Sports Earbuds', 55)">Add to Cart</button>
+      </div>
+
+      <!-- Product 9 -->
+      <div class="product">
+        <img src="OIP-1430565621.jpg" alt="Headphone 7">
+        <h2>Studio Headphone</h2>
+        <p>$180</p>
+        <button onclick="addToCart('Studio Headphone', 180)">Add to Cart</button>
+      </div>
+
+      <!-- Product 10 -->
+      <div class="product">
+        <img src="OIP-1429849525.jpg" alt="Earbuds 3">
+        <h2>Noise Cancelling Earbuds</h2>
+        <p>$95</p>
+        <button onclick="addToCart('Noise Cancelling Earbuds', 95)">Add to Cart</button>
+      </div>
+
+      <!-- Product 11 -->
+      <div class="product">
+        <img src="OIP-1558886505.jpg" alt="Headphone 8">
+        <h2>Budget Wired Headphone</h2>
+        <p>$35</p>
+        <button onclick="addToCart('Budget Wired Headphone', 35)">Add to Cart</button>
+      </div>
+
+      <!-- Product 12 -->
+      <div class="product">
+        <img src="OIP-1526295509.jpg" alt="Headphone 9">
+        <h2>Premium Wireless Earbuds</h2>
+        <p>$130</p>
+        <button onclick="addToCart('Premium Wireless Earbuds', 130)">Add to Cart</button>
+      </div>
+
+    </section>
+  </main>
+
+  <aside id="cart">
+    <h2>Your Cart</h2>
+    <ul id="cart-items"></ul>
+    <p id="total">Total: $0</p>
+    <button id="checkout">Checkout</button>
+  </aside>
+
+  <script src="script.js"></script>
+</body>
+</html>
